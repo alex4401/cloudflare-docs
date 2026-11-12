@@ -491,14 +491,6 @@ To create a signed header value from request attributes:
 encode_base64(sha256(concat(to_string(ip.src), to_string(http.request.timestamp.sec), "my-secret-key")))
 ```
 
-:::note[Notes]
-
-The `sha256()` function is available as an Enterprise add-on and requires a specific entitlement. Contact your account team to enable it.
-
-You can only use the `sha256()` function in rewrite expressions of [Transform Rules](/rules/transform/).
-
-:::
-
 ### `split`
 
 <code>split(input <Type text="String" />, separator <Type text="String" />, limit <Type text="Integer" />)</code>: <Type text="Array<String>" />
